@@ -1,0 +1,28 @@
+<BundleInfo name="ChimeraX-Tinder"
+        version="0.1" package="chimerax.tinder"
+          minSessionVersion="1" maxSessionVersion="1">
+
+  <Author>Dmitry Solovey</Author>
+  <Email>dmnemch@gmail.com</Email>
+  <URL>ist.ac.at</URL>
+
+  <Synopsis>ChimeraX tinder: select structures via + and - keys</Synopsis>
+  <Description>
+  TINDER (Through Inspection Never Discard Excellent pRoteins), insired by Basile Wicky similar tool for PyMol
+  </Description>
+
+  <Categories>
+    <Category name="General"/>
+  </Categories>
+
+  <Dependencies>
+    <Dependency name="ChimeraX-Core" version="~=1.1"/>
+  </Dependencies>
+
+  <Classifiers>
+    <PythonClassifier>Development Status :: 3 - Alpha</PythonClassifier>
+    <ChimeraXClassifier>ChimeraX :: Command :: tinder :: General ::
+    Tinder</ChimeraXClassifier>
+  </Classifiers>
+
+</BundleInfo>
